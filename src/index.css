@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Roboto+Slab:wght@400;500;700&family=Roboto+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 45 20% 96%;
+    --foreground: 216 12% 11%;
+
+    --card: 45 20% 96%;
+    --card-foreground: 216 12% 11%;
+
+    --popover: 45 20% 96%;
+    --popover-foreground: 216 12% 11%;
+
+    --primary: 216 100% 33%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 50 8% 82%;
+    --secondary-foreground: 216 12% 11%;
+
+    --muted: 50 8% 88%;
+    --muted-foreground: 216 5% 47%;
+
+    --accent: 50 8% 82%;
+    --accent-foreground: 216 12% 11%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 50 6% 82%;
+    --input: 50 6% 82%;
+    --ring: 216 100% 33%;
+
+    --radius: 0.25rem;
+
+    --ledger: 215 3% 47%;
+    --paper: 45 20% 96%;
+    --ink: 216 12% 11%;
+    --cobalt: 216 100% 33%;
+    --rule: 50 6% 82%;
+
+    --sidebar-background: 45 15% 94%;
+    --sidebar-foreground: 216 12% 11%;
+    --sidebar-primary: 216 100% 33%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 50 8% 88%;
+    --sidebar-accent-foreground: 216 12% 11%;
+    --sidebar-border: 50 6% 82%;
+    --sidebar-ring: 216 100% 33%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+    font-feature-settings: 'kern';
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Roboto Slab', serif;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Roboto Slab', serif;
+  }
+  .font-body {
+    font-family: 'Inter', sans-serif;
+  }
+  .font-mono-ledger {
+    font-family: 'Roboto Mono', monospace;
+  }
+  .tabular-nums {
+    font-feature-settings: 'tnum';
+  }
+}
